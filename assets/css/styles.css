@@ -324,6 +324,7 @@ h1,h2,h3,p{margin:0}
   .cat__label{left:14px;right:14px;bottom:12px}
   .cat__name{font-size:1.12rem}
   .cat__go{font-size:.76rem}
+  .cat{aspect-ratio:1/1}
   .footer__grid{grid-template-columns:1fr;gap:28px;padding-bottom:24px}
   .footer__about{margin-left:auto;margin-right:auto;text-align:center}
   .footer__logo{display:flex;justify-content:center}
