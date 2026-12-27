@@ -182,7 +182,7 @@ h1,h2,h3,p{margin:0}
 .cashea__step{display:flex;gap:16px;align-items:flex-start}
 .cashea__num{width:40px;height:40px;border-radius:12px;background:var(--cashea);color:var(--cashea-ink);font-family:var(--font-display);font-weight:800;font-size:1.35rem;display:flex;align-items:center;justify-content:center;flex:none}
 .cashea__step strong{display:block;font-family:var(--font-display);font-weight:700;font-size:1.15rem;letter-spacing:.04em;text-transform:uppercase}
-.cashea__step span{color:#bdbdbd;font-size:.92rem}
+.cashea__step > div > span{color:#bdbdbd;font-size:.92rem}
 .cashea__media img{border-radius:18px;box-shadow:0 24px 60px rgba(0,0,0,.5);width:100%;height:auto}
 .cashea__note{margin-top:14px;font-size:.8rem;color:#8f8f8f}
 
