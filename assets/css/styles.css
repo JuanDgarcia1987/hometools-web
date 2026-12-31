@@ -59,8 +59,8 @@ h1,h2,h3,p{margin:0}
 .marquee__group{display:flex;align-items:center;gap:34px;padding:9px 17px;flex:none}
 .marquee__item{display:inline-flex;align-items:center;gap:12px;font-family:var(--font-display);font-weight:700;font-size:1.02rem;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
 .marquee__item .dot{width:6px;height:6px;border-radius:50%;background:var(--red);flex:none}
-.marquee__logo{height:30px;width:auto}
-.marquee__logo--cashea{height:32px}
+.marquee__logo{height:42px;width:auto}
+.marquee__logo--cashea{height:40px}
 @keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 @media (prefers-reduced-motion:reduce){.marquee__track{animation:none}}
 
