@@ -108,7 +108,7 @@ h1,h2,h3,p{margin:0}
 .chip img{height:22px;width:auto}
 .chip svg{width:20px;height:20px;color:var(--cashea);flex:none}
 .chip--cashea{padding-left:12px}
-.chip--cashea img{height:100px;width:auto}
+.chip--cashea img{height:60px;width:auto}
 .chip--cashea .chip__cashea-text{background:var(--cashea);color:var(--cashea-ink);border-radius:999px;padding:3px 10px;font-family:var(--font-display);font-weight:700;letter-spacing:.04em;text-transform:uppercase;font-size:.95rem}
 
 /* ---------- Trust bar ---------- */
