@@ -17,7 +17,7 @@
   --line:#e8e8e8;
   --gray:#5f6368;
   --gray-2:#8a8f95;
-  --cashea:#F7E600;
+  --cashea:#fdfa3d;
   --cashea-ink:#111111;
   --green:#25D366;
   --cinet:#1F3A6E;
@@ -159,7 +159,7 @@ h1,h2,h3,p{margin:0}
 .card__price-row{display:flex;align-items:baseline;gap:8px;margin-top:auto}
 .card__price{font-family:var(--font-display);font-weight:800;font-size:1.75rem;letter-spacing:.01em;line-height:1}
 .card__usd{font-size:.75rem;color:var(--gray-2);font-weight:600}
-.card__cuotas{display:flex;align-items:center;gap:8px;background:#fffbe0;border:1px solid #f3e88a;border-radius:10px;padding:7px 10px;font-size:.83rem;font-weight:600;color:var(--cashea-ink)}
+.card__cuotas{display:flex;align-items:center;gap:8px;background:#fff9dc;border:1px solid #f0c040;border-radius:10px;padding:7px 10px;font-size:.83rem;font-weight:600;color:var(--cashea-ink)}
 .card__cuotas img{height:18px;width:auto;flex:none}
 .card__cuotas span{min-width:0}
 .card__cuotas b{font-weight:700}
